@@ -1,0 +1,13 @@
+{
+  "name": "watercolor-image-generator",
+  "private": true,
+  "type": "module",
+  "description": "Generate beautiful watercolor illustrations. Use when the user asks for a watercolor painting, wet-on-wet effect, or translucent color art.",
+  "scripts": {
+    "build-visual-brief": "node scripts/build-visual-brief.mjs",
+    "style-menu": "node scripts/style-menu.mjs",
+    "smoke": "node scripts/smoke-check.mjs",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

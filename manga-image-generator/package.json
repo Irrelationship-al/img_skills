@@ -1,0 +1,13 @@
+{
+  "name": "manga-image-generator",
+  "private": true,
+  "type": "module",
+  "description": "Generate black and white manga panels and illustrations. Use when the user asks for manga, screentone, or monochrome comic art.",
+  "scripts": {
+    "build-visual-brief": "node scripts/build-visual-brief.mjs",
+    "style-menu": "node scripts/style-menu.mjs",
+    "smoke": "node scripts/smoke-check.mjs",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

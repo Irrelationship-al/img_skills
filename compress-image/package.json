@@ -1,0 +1,10 @@
+{
+  "name": "compress-image",
+  "private": true,
+  "type": "module",
+  "description": "Standalone compress-image skill package",
+  "scripts": {
+    "compress": "npx -y bun scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

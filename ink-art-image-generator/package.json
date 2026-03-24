@@ -1,0 +1,13 @@
+{
+  "name": "ink-art-image-generator",
+  "private": true,
+  "type": "module",
+  "description": "Generate traditional ink brush and wash paintings. Use when the user asks for sumi-e, traditional chinese/japanese painting, or ink wash.",
+  "scripts": {
+    "build-visual-brief": "node scripts/build-visual-brief.mjs",
+    "style-menu": "node scripts/style-menu.mjs",
+    "smoke": "node scripts/smoke-check.mjs",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

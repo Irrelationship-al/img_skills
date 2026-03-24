@@ -1,0 +1,16 @@
+{
+  "name": "article-illustrator-2",
+  "private": true,
+  "type": "module",
+  "description": "Standalone article-illustrator-2 skill package",
+  "scripts": {
+    "scaffold": "npx -y bun scripts/scaffold.ts",
+    "build-prompts": "npx -y bun scripts/build-prompts.ts",
+    "build-batch": "npx -y bun scripts/build-batch.ts",
+    "insert-images": "npx -y bun scripts/insert-images.ts",
+    "illustrate": "node scripts/illustrate-article.mjs",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs ./scripts/vendor/weryai-image/main.ts",
+    "compress": "npx -y bun ./scripts/vendor/compression-runtime/scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

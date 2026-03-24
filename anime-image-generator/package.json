@@ -1,0 +1,13 @@
+{
+  "name": "anime-image-generator",
+  "private": true,
+  "type": "module",
+  "description": "Generate high-quality anime style illustrations. Use when the user asks for anime, light novel covers, or japanese animation style art.",
+  "scripts": {
+    "build-visual-brief": "node scripts/build-visual-brief.mjs",
+    "style-menu": "node scripts/style-menu.mjs",
+    "smoke": "node scripts/smoke-check.mjs",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}

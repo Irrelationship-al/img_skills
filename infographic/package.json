@@ -1,0 +1,14 @@
+{
+  "name": "infographic",
+  "private": true,
+  "type": "module",
+  "description": "Standalone infographic skill package",
+  "scripts": {
+    "scaffold": "npx -y bun scripts/scaffold.ts",
+    "build-prompt": "npx -y bun scripts/build-prompt.ts",
+    "build-batch": "npx -y bun scripts/build-batch.ts",
+    "generate": "node ./scripts/vendor/weryai-image/run-generate.mjs ./scripts/vendor/weryai-image/main.ts",
+    "compress": "npx -y bun ./scripts/vendor/compression-runtime/scripts/main.ts",
+    "test": "npm --prefix scripts test"
+  }
+}
